@@ -1,0 +1,6 @@
+{
+  "name": "PBCS Amasiga Prototype",
+  "description": "Interactive hardware simulator, battery engineering lab, and Kigali battery-exchange operations prototype for the PBCS Portable Battery Cooking System (Amasiga).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
